@@ -1,0 +1,11 @@
+@startuml
+abstract class Participante {
+- String nombre
+- String pais
++ String getNombre()
++ String getPais()
++ {abstract}void mostrarInformacion()
+}
+
+
+@enduml
